@@ -24,15 +24,15 @@ cd pizza-sales-pipeline
 ```
 
 2. **Получение данных через DVC:**
-%```bash
+```bash
 dvc pull
-%```
+```
 При отсутствии настроенного удаленного DVC-хранилища исходный файл `raw_dataset.csv` необходимо поместить в каталог `data/`.
 
 3. **Установка зависимостей:**
-%```bash
+```bash
 pip install -r requirements.txt
-%```
+```
 
 4. **Запуск исследования:**
 Открыть файл `notebooks/analysis.ipynb` в среде Jupyter Notebook / VS Code и выполнить перезапуск всех ячеек через команду **Restart & Run All**.
